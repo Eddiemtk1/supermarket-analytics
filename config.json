@@ -1,0 +1,10 @@
+{
+  "csv_path": "Supermarket_dataset_PAI.csv",
+  "db_path": "outputs/supermarket.db",
+  "cleaned_csv_path": "outputs/cleaned_baskets.csv",
+  "export_dir": "outputs/exports",
+  "charts_dir": "outputs/charts",
+  "log_path": "outputs/activity.log",
+  "min_co_baskets": 10,
+  "default_top_k": 5
+}
